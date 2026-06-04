@@ -1,0 +1,60 @@
+.our-promotion {
+  margin-top: 317px;
+  height: 406px;
+  background-color: var(--color-grey);
+  @include mobile {
+    margin-top: 80px;
+    padding: 0 20px;
+    background-color: var(--color-white);
+  }
+  &__info {
+    max-width: 40%;
+    @include mobile {
+      text-align: center;
+      max-width: 100%;
+    }
+  }
+
+  &__title {
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 32px;
+    margin-bottom: 30px;
+  }
+
+  &__description {
+    font-family: var(--font-family-alt);
+    font-size: 24px;
+  }
+
+  &__phones {
+    display: flex;
+    @include mobile {
+      display: none;
+    }
+    height: auto;
+    margin-top: -165px;
+    position: relative;
+
+    &_1 {
+      height: 100%;
+      position: absolute;
+      left: -63%;
+      top: 50%;
+      translate: 0 -50%;
+    }
+    &_2 {
+      width: 100%;
+    }
+  }
+
+  .container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-height: max-content;
+    @include mobile {
+      justify-content: center;
+    }
+  }
+}

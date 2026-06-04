@@ -1,0 +1,49 @@
+.footer {
+  color: var(--color-white);
+  text-transform: uppercase;
+  font-size: 16px;
+  padding: 43px 0;
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+    @include mobile {
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+      text-align: center;
+    }
+  }
+
+  &__copyright {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    @include mobile {
+      order: 2;
+    }
+  }
+
+  &__links {
+    font-size: 13px;
+    display: flex;
+    gap: 40px;
+    &_white {
+      color: var(--color-grey-link);
+    }
+
+    @include mobile {
+      flex-direction: column;
+      gap: 20px;
+    }
+  }
+
+  &__btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    @include mobile {
+      order: 1;
+    }
+  }
+}

@@ -1,0 +1,102 @@
+.home-card {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  height: 735px;
+  color: var(--color-white);
+  position: relative;
+  text-transform: uppercase;
+
+  &__tag {
+    position: absolute;
+    padding: 10px 20px;
+    right: -32px;
+    top: -40px;
+    background-color: var(--color-turquoise);
+  }
+
+  &__tag::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -14px;
+    width: 0;
+    height: 0;
+    border-bottom: 14px solid transparent;
+    border-left: 14px solid var(--color-turquoise-dark);
+  }
+
+  &__info {
+    position: relative;
+    max-width: 485px;
+    margin-bottom: 300px;
+    @include mobile {
+      margin: 0;
+      align-self: center;
+    }
+  }
+
+  &__title {
+    font-weight: 100;
+    font-size: 76px;
+
+    @include mobile {
+      font-size: 55px;
+    }
+
+    &_bold {
+      font-weight: 700;
+    }
+  }
+
+  &__loading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  &__line {
+    flex: 1;
+    height: 1px;
+    background-color: var(--color-white);
+  }
+
+  &__download {
+    display: flex;
+    gap: 20px;
+    @include mobile {
+      flex-direction: column;
+    }
+  }
+
+  &__btn {
+    position: absolute;
+    left: 50%;
+    translate: -50% 25%;
+    bottom: -12px;
+    box-shadow: 1px 4px 24px #00000059;
+  }
+
+  &__link-in-btn {
+    color: var(--color-white);
+    display: flex;
+    gap: 24px;
+    text-decoration: none;
+  }
+}
+
+.phone-width-img {
+  position: relative;
+  @include mobile {
+    display: none;
+  }
+  &__phone {
+    display: block;
+  }
+  &__screen {
+    position: absolute;
+    top: 74px;
+    left: 19px;
+  }
+}

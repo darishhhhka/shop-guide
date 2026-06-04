@@ -1,0 +1,9 @@
+.partnership-section {
+  @include flex-center;
+  flex-direction: column;
+  gap: 30px;
+  text-align: center;
+  padding: 60px 0;
+  font-family: var(--font-family-alt);
+  font-size: 24px;
+}

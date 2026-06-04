@@ -1,0 +1,29 @@
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin fluid-text($min: 14, $max: 76) {
+  font-size: clamp(#{$min}, #{$max / 1600 * 100}vw, #{max});
+}
+
+@mixin reset-button {
+  padding: 0;
+  border: none;
+  border-color: transparent;
+  cursor: pointer;
+}
+
+@mixin container {
+  margin-inline: auto;
+  max-width: 1290px;
+}
+
+$mobile: 830px;
+
+@mixin mobile {
+  @media (max-width: $mobile) {
+    @content;
+  }
+}

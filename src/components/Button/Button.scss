@@ -1,0 +1,39 @@
+.button {
+  @include reset-button;
+  color: var(--color-white);
+  text-transform: uppercase;
+
+  &_fill {
+    border-radius: var(--border-radius-lg);
+    background-color: var(--color-turquoise);
+    padding: 20px 60px;
+  }
+
+  &_outline {
+    background-color: transparent;
+    border-radius: var(--border-radius-sm);
+    border: var(--border);
+    padding: 10px 20px;
+    font-size: 18px;
+  }
+
+  &_size-sm {
+    font-size: 14px;
+  }
+
+  &_size-md {
+    font-size: 16px;
+  }
+
+  &_size-xl {
+    font-size: 18px;
+  }
+
+  &_weight-md {
+    font-weight: 400;
+  }
+
+  &_weight-xl {
+    font-weight: 600;
+  }
+}
