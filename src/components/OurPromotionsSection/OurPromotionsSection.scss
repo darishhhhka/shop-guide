@@ -29,12 +29,13 @@
 
   &__phones {
     display: flex;
-    @include mobile {
-      display: none;
-    }
+    width: clamp(280px, 23vw, 450px);
     height: auto;
     margin-top: -165px;
     position: relative;
+    @include mobile {
+      display: none;
+    }
 
     &_1 {
       height: 100%;
@@ -52,7 +53,7 @@
     display: flex;
     justify-content: space-around;
     align-items: center;
-    max-height: max-content;
+    height: 100%;
     @include mobile {
       justify-content: center;
     }

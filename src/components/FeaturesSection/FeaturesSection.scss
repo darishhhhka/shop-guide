@@ -1,9 +1,10 @@
 .features {
   background-color: var(--color-turquoise);
   color: var(--color-white);
-  padding: 60px 0;
+  padding: 60px 0 0 100px;
   height: 430px;
   display: flex;
+  gap: 45px;
 
   @include mobile {
     display: none;
@@ -19,13 +20,14 @@
   &__tabs {
     display: flex;
     font-weight: 700;
-    font-size: 32px;
+    font-size: 2rem;
     gap: 40px;
 
     text-transform: uppercase;
   }
 
   &__tab {
+    white-space: nowrap;
     cursor: pointer;
     opacity: 0.4;
     &_active {
@@ -40,19 +42,30 @@
     max-width: 680px;
   }
 
-  &__phone {
-    @include flex-center;
+  &__phone-wrap {
+    height: 565px;
+    max-width: 277px;
     flex: 1;
     margin-top: -8%;
     overflow: hidden;
-    height: 565px;
-    position: relative;
     z-index: 2;
   }
 
+  &__phone {
+    @include flex-center;
+    position: relative;
+    height: auto;
+  }
+
+  &__img-phone {
+    width: 100%;
+  }
+
   &__phone-screen {
+    max-width: 90%;
     position: absolute;
-    margin: 55px 17px 79px 17px;
+    top: 9%;
+    left: 6%;
   }
 
   &__line {

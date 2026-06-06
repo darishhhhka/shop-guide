@@ -1,7 +1,0 @@
-$mobile: 481px;
-
-@mixin mobile {
-  @media (max-width: $mobile) {
-    @content;
-  }
-}
