@@ -2,9 +2,7 @@
   display: flex;
   align-items: flex-end;
   justify-content: space-around;
-  height: 735px;
   color: var(--color-white);
-  position: relative;
   text-transform: uppercase;
 
   &__tag {
@@ -38,10 +36,10 @@
 
   &__title {
     font-weight: 100;
-    font-size: 76px;
+    font-size: var(--font-size-title-xl);
 
     @include mobile {
-      font-size: 55px;
+      font-size: var(--font-size-title-md);
     }
 
     &_bold {
@@ -68,21 +66,6 @@
     @include mobile {
       flex-direction: column;
     }
-  }
-
-  &__btn {
-    position: absolute;
-    left: 50%;
-    translate: -50% 25%;
-    bottom: -12px;
-    box-shadow: 1px 4px 24px #00000059;
-  }
-
-  &__link-in-btn {
-    color: var(--color-white);
-    display: flex;
-    gap: 24px;
-    text-decoration: none;
   }
 }
 

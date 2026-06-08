@@ -38,25 +38,15 @@
   &__description {
     margin-top: 30px;
     font-family: var(--font-family-alt);
-    font-size: 24px;
+    font-size: var(--text-xl);
     max-width: 680px;
   }
 
   &__phone-wrap {
-    height: 565px;
-    max-width: 277px;
-    flex: 1;
-    margin-top: -8%;
-    overflow: hidden;
-    z-index: 2;
-  }
-
-  &__phone {
-    @include flex-center;
+    align-self: center;
     position: relative;
-    height: auto;
+    width: clamp(180px, 20vw, 277px);
   }
-
   &__img-phone {
     width: 100%;
   }

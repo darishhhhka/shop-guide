@@ -1,5 +1,6 @@
 import phone1 from "../../assets/our-promotion-phone-1.png";
 import phone2 from "../../assets/our-promotion-phone-2.png";
+import { Title } from "../Title/Title";
 import "./OurPromotionsSection.scss";
 
 export const OurPromotionsSection = () => {
@@ -7,7 +8,7 @@ export const OurPromotionsSection = () => {
     <section className="our-promotion">
       <div className="container">
         <div className="our-promotion__info">
-          <h2 className="our-promotion__title">Наши акции</h2>
+          <Title>Наши акции</Title>
           <p className="our-promotion__description">
             Каждый день в Москве проходят распродажи. В акциях и скидках
             дня могут принимать участие любые группы товаров. Особенно популярны

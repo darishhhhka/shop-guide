@@ -1,6 +1,6 @@
 import "./App.scss";
 import { AdvantageSection } from "./components/AdvantageSection/AdvantageSection";
-import { BrendSection } from "./components/BrendsSection/BreandSection";
+import { BrendSection } from "./components/BrandsSection/BrandSection";
 import { FeaturesSection } from "./components/FeaturesSection/FeaturesSection";
 import { Footer } from "./components/Footer/Footer";
 import { HomeScreen } from "./components/HomeScreen/HomeScreen";

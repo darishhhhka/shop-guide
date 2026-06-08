@@ -3,6 +3,7 @@ import { FEATURES } from "../../constants/constants";
 import "./FeaturesSection.scss";
 import { motion } from "framer-motion";
 import phone from "../../assets/iPhone-black.png";
+import { Title } from "../Title/Title";
 
 export const FeaturesSection = () => {
   const [activeTabIndex, setActiveTabIndex] = useState<number>(0);
@@ -57,7 +58,8 @@ export const FeaturesSection = () => {
               onClick={() => setActiveTabIndex(index)}
               className={`features__tab ${activeTabIndex === index && "features__tab_active"}`}
             >
-              {f.title}
+              <Title>{f.title}</Title>
+
               {activeTabIndex === index && (
                 <div className="features__line"></div>
               )}

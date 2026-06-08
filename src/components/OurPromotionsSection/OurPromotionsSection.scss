@@ -15,23 +15,18 @@
     }
   }
 
-  &__title {
-    font-weight: 700;
-    text-transform: uppercase;
-    font-size: 32px;
+  .title {
     margin-bottom: 30px;
   }
 
   &__description {
     font-family: var(--font-family-alt);
-    font-size: 24px;
+    font-size: var(--text-xl);
   }
 
   &__phones {
-    display: flex;
     width: clamp(280px, 23vw, 450px);
-    height: auto;
-    margin-top: -165px;
+    align-self: end;
     position: relative;
     @include mobile {
       display: none;

@@ -1,10 +1,8 @@
-import { Button } from "../Button/Button";
 import "./HomeCard.scss";
 import googlePlay from "../../assets/icon-google-play.svg";
 import appStore from "../../assets/icon-app-store.svg";
 import phone from "../../assets/iPhone-white.png";
 import imageInPhone from "../../assets/image-in-phone.png";
-import arrow from "../../assets/arrow.svg";
 
 export const HomeCard = () => {
   return (
@@ -30,13 +28,6 @@ export const HomeCard = () => {
         <img className="phone-width-img__phone" src={phone} alt="" />
         <img className="phone-width-img__screen" src={imageInPhone} alt="" />
       </div>
-      <Button weight="xl" size="sm" className="home-card__btn" variant="fill">
-        <a className="home-card__link-in-btn" href="#advantage">
-          Вниз
-          <img src={arrow} alt="" />
-          Вниз
-        </a>
-      </Button>
     </div>
   );
 };

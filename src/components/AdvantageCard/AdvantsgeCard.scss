@@ -12,13 +12,13 @@
 
   &__title {
     text-transform: uppercase;
-    font-size: 24px;
+    font-size: var(--text-xl);
     margin-bottom: 20px;
   }
 
   &__subtitle {
     font-family: var(--font-family-futura-demic);
-    font-size: 18px;
+    font-size: var(--text-md);
     line-height: 20px;
   }
 }

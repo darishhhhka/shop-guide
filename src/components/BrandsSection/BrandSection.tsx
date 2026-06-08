@@ -3,6 +3,7 @@ import { BRENDS } from "../../constants/constants";
 import "./BrandSection.scss";
 import arrowLeft from "../../assets/arrow-left.svg";
 import arrowRight from "../../assets/arrow-right.svg";
+import { Title } from "../Title/Title";
 
 export const BrendSection = () => {
   const [showArrow, setShowArrow] = useState<boolean>(false);
@@ -32,7 +33,8 @@ export const BrendSection = () => {
 
   return (
     <section className="brands">
-      <h2 className="brands__title">Наши партнеры</h2>
+      <Title>Наши партнеры</Title>
+
       <div className="brands_bg-red">
         <div className="brands__viewport" ref={viewport}>
           {showArrow && (

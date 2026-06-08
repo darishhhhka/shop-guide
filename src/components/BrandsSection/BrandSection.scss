@@ -4,12 +4,8 @@
   flex-direction: column;
   gap: 28px;
 
-  &__title {
+  .title {
     color: var(--color-red);
-    font-size: 32px;
-    font-weight: 700;
-    text-transform: uppercase;
-    align-self: center;
   }
 
   &__brand {
@@ -35,6 +31,7 @@
     background-color: #ed6b62;
     translate: 0 -50%;
     cursor: pointer;
+    z-index: 2;
 
     &_left {
       left: 0;
@@ -46,11 +43,12 @@
   }
 
   &__viewport {
+    @include flex-center;
     position: relative;
   }
   .container {
     display: flex;
-    justify-content: center;
+    justify-content: start;
     gap: 44px;
     overflow: hidden;
   }
